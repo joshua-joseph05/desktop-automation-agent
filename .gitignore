@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Recorded activity and test results (must never be committed)
+data/
+captures/
+results/
+*.db
+*.db-*
+*.sqlite*
+*.log
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# macOS and local settings
+.DS_Store
+.claude/settings.local.json
