@@ -162,7 +162,7 @@ Suggestions may also be better habits: a shortcut, a template, a built-in featur
 
 | Phase | Deliverable | Move on when |
 |---|---|---|
-| 0. Define | 5-10 real repetitive tasks in [TASKS.md](TASKS.md); mockup of the main screens | About five normal workdays are logged and I like the mockup |
+| 0. Define | 5-10 real repetitive tasks in `TASKS.md`; mockup of the main screens | About five normal workdays are logged and I like the mockup |
 | 1. Observe | Recorder test first, then menu bar app, recorder and daily timeline | All acceptance tests in section 6.9 pass |
 | 2. Detect | Ranked list of repeated workflows | At least 60% of observable tasks in TASKS.md are found, using 2-3 weeks of activity |
 | 3. Recommend | Suggestions window with estimates | I would act on at least 3 of the top 10 |
@@ -172,6 +172,8 @@ Suggestions may also be better habits: a shortcut, a template, a built-in featur
 If Phase 2 or 3 misses its target, improve the data or detection before moving on.
 
 "Observable" means the task leaves a trace in the recorded events. Mark the others in TASKS.md; many of them would be a reason to add a browser extension.
+
+`TASKS.md` describes my daily routine, so it stays on my Mac and is never committed.
 
 **Keep the test honest:** do not use TASKS.md to tune the detector. Record separate days for tuning.
 
@@ -448,7 +450,7 @@ Generated scripts come later. They need their own safety spec before any are run
 
 ## 12. Next steps
 
-1. Fill in [TASKS.md](TASKS.md) over about five normal workdays.
+1. Fill in `TASKS.md` over about five normal workdays.
 2. Mock up the Suggestions and detail screens with made-up data, and revise until I like them.
 3. Decide which browsers need support.
 4. Start Phase 1 with the recorder test in 6.8. It can run while I fill in TASKS.md.

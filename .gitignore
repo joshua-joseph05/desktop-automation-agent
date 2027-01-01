@@ -17,6 +17,9 @@ results/
 *.sqlite*
 *.log
 
+# Personal task list (stays on this Mac)
+TASKS.md
+
 # Secrets
 .env
 .env.*
