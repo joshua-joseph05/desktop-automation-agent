@@ -28,11 +28,22 @@ If PLAN.md already settles part of the approach, say so and give options only fo
 
 After writing and testing it:
 
-- Show me the code you wrote in the chat, in sections, with a link to each file.
+- Show me the important code in the chat, most important first, in sections, with a link to each file. Link to the rest. The ranking rules are below.
 - Explain each section in plain language: what it does, why it is written that way, and how it connects to the rest. Define unfamiliar terms.
 - Point out anything that records activity, saves to disk, uses the internet, changes my files or adds a library.
 - Say what you tested, what the results were, and what is untested or uncertain.
 - Wait for my questions or approval before merging or starting the next feature.
+
+### Rank the code by importance
+
+I review the important code; you run an automated review of the rest. For each feature or part:
+
+- Rank the pieces of code you wrote (functions or sections, not just whole files) from most to least important to that feature. Show me the ranking with a one-line reason for each.
+- **Important: show it to me for review.** This is the code the feature depends on to work correctly: its main logic, key calculations and the connections between parts.
+- Always treat code as important if it records the screen or activity, filters secrets, stores or deletes data, handles permissions, uses the internet, starts or stops programs, or runs commands or automations.
+- **Not important: run an automated review.** This covers things like simple setup, text, layout and small helpers. Run the tests and the `/code-review` skill on it, and fix real problems.
+- Tell me what the automated review covered, what it found and what you fixed. If a fix touches important code, show me that code again.
+- If you are unsure, or the automated review finds a serious problem, move that code to important and show it to me.
 
 ## Git and GitHub
 
