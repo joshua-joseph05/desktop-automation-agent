@@ -34,6 +34,20 @@ After writing and testing it:
 - Say what you tested, what the results were, and what is untested or uncertain.
 - Wait for my questions or approval before merging or starting the next feature.
 
+### Help me review by risk
+
+I can't read every line closely, so show me where to spend my time. With each change:
+
+- List every changed file, what it is for and its risk level. If unsure, use the higher level.
+  - **High, I read every line:** recording the screen or activity, filtering secrets, storing or deleting data, permissions, using the internet, starting or stopping programs, and running commands or automations.
+  - **Medium, I read the key functions:** main logic, calculations, and loading data. Name those functions and the edge cases to try.
+  - **Low, I skim and try it:** screens, text and simple setup.
+- Show high-risk code in full in the chat. Low-risk code can be summarized with a link.
+- Give me a reading order, and show where data enters, where it is saved or sent, and how the parts connect.
+- Give me the commands to run the tests and try the change myself.
+- Point out anything I didn't ask for, and any test that was removed, skipped or loosened.
+- If the change is too big to review in one sitting, split it before asking me to review.
+
 ## Git and GitHub
 
 - Keep all work in this project's GitHub repo. Never commit directly to `main`.
